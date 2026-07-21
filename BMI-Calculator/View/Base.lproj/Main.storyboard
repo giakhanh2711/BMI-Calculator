@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="BMI_Calculator" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" alpha="0.5" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="zoro" translatesAutoresizingMaskIntoConstraints="NO" id="fpc-AT-Xu2">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="JA8-hd-6vz">
+                                <rect key="frame" x="16" y="118" width="361" height="666"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YC9-OZ-ck1">
+                                        <rect key="frame" x="0.0" y="0.0" width="361" height="403"/>
+                                        <attributedString key="attributedText">
+                                            <fragment>
+                                                <string key="content">CALCULATE
+</string>
+                                                <attributes>
+                                                    <font key="NSFont" metaFont="system" size="26"/>
+                                                </attributes>
+                                            </fragment>
+                                            <fragment content="YOUR BMI">
+                                                <attributes>
+                                                    <font key="NSFont" metaFont="system" size="26"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" lineSpacing="3" lineHeightMultiple="1" tighteningFactorForTruncation="0.0"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="tSM-s3-Nel" userLabel="First Slider Label">
+                                        <rect key="frame" x="0.0" y="413" width="361" height="21"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Height" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="o5L-Ud-ga2">
+                                                <rect key="frame" x="0.0" y="0.0" width="180.66666666666666" height="21"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="1.0m" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ak5-75-a37">
+                                                <rect key="frame" x="180.66666666666663" y="0.0" width="180.33333333333337" height="21"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="21" id="VI1-3E-EfN"/>
+                                        </constraints>
+                                    </stackView>
+                                    <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="1" minValue="0.0" maxValue="2" translatesAutoresizingMaskIntoConstraints="NO" id="kAp-0T-Aho">
+                                        <rect key="frame" x="-2" y="444" width="365" height="61"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="60" id="W6D-nY-yae"/>
+                                        </constraints>
+                                        <connections>
+                                            <action selector="heightSliderChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="vZj-Ax-s78"/>
+                                        </connections>
+                                    </slider>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="Fgs-WU-PY1" userLabel="Second Slider Label">
+                                        <rect key="frame" x="0.0" y="514" width="361" height="21"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Weight" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KDq-Km-7eG">
+                                                <rect key="frame" x="0.0" y="0.0" width="180.66666666666666" height="21"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="21"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="100Kg" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4RN-FL-rDA">
+                                                <rect key="frame" x="180.66666666666663" y="0.0" width="180.33333333333337" height="21"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="21" id="AS5-5y-Sdn"/>
+                                        </constraints>
+                                    </stackView>
+                                    <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="100" minValue="0.0" maxValue="200" translatesAutoresizingMaskIntoConstraints="NO" id="g5n-Nq-bbQ">
+                                        <rect key="frame" x="-2" y="545" width="365" height="61"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="60" id="3uJ-fg-voA"/>
+                                        </constraints>
+                                        <connections>
+                                            <action selector="weightSliderChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="zZR-yN-qDw"/>
+                                        </connections>
+                                    </slider>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="JMN-A1-alF">
+                                        <rect key="frame" x="0.0" y="615" width="361" height="51"/>
+                                        <color key="backgroundColor" red="0.96470588450000005" green="0.87058818339999999" blue="0.90980386729999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="51" id="gzl-Zh-BeR"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="28"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Calculate"/>
+                                        <connections>
+                                            <action selector="calculateButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Pf4-3O-1pw"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="fpc-AT-Xu2" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="BS2-Ab-pJ9"/>
+                            <constraint firstAttribute="bottom" secondItem="fpc-AT-Xu2" secondAttribute="bottom" id="FsZ-Qf-tUl"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="fpc-AT-Xu2" secondAttribute="trailing" id="MDi-nR-3bV"/>
+                            <constraint firstItem="JA8-hd-6vz" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="TIO-4d-J3m"/>
+                            <constraint firstItem="fpc-AT-Xu2" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="YRE-bC-fIp"/>
+                            <constraint firstItem="JA8-hd-6vz" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="bId-QT-WwJ"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="JA8-hd-6vz" secondAttribute="trailing" id="e7v-8X-eyh"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="JA8-hd-6vz" secondAttribute="bottom" id="hm9-tc-TEB"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="curHeightUILabel" destination="ak5-75-a37" id="A2C-1f-aXd"/>
+                        <outlet property="curWeightUILabel" destination="4RN-FL-rDA" id="bEk-be-YfG"/>
+                        <segue destination="edO-Ut-87J" kind="presentation" identifier="goToResult" id="nqF-cA-hF1"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="48" y="-2"/>
+        </scene>
+        <!--Second View Controller-->
+        <scene sceneID="b0E-eB-vVw">
+            <objects>
+                <viewController id="edO-Ut-87J" userLabel="Second View Controller" customClass="SecondViewController" customModule="BMI_Calculator" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="QBH-QS-2DJ">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="crew-bmi" translatesAutoresizingMaskIntoConstraints="NO" id="Vc9-8r-Z9u">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="783"/>
+                            </imageView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="YN2-mp-SBt">
+                                <rect key="frame" x="100.00000000000001" y="277.66666666666669" width="193.33333333333337" height="127.66666666666669"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="RESULT" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pgs-Ig-vkR">
+                                        <rect key="frame" x="38.333333333333336" y="0.0" width="116.33333333333331" height="49"/>
+                                        <fontDescription key="fontDescription" name="KohinoorBangla-Semibold" family="Kohinoor Bangla" pointSize="35"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="19.5" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oBl-oX-BhE">
+                                        <rect key="frame" x="70.666666666666657" y="52" width="52" height="32.666666666666657"/>
+                                        <fontDescription key="fontDescription" name="Futura-Medium" family="Futura" pointSize="25"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Eat more healthy &lt;3" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hw7-mi-Ktp">
+                                        <rect key="frame" x="0.0" y="87.666666666666629" width="193.33333333333334" height="40"/>
+                                        <fontDescription key="fontDescription" name="Noteworthy-Light" family="Noteworthy" pointSize="25"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3wU-CN-9Hi">
+                                <rect key="frame" x="0.0" y="502" width="393" height="51"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="51" id="d8Q-A4-UHy"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="28"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="RECALCULATE">
+                                    <color key="titleColor" red="0.72156864399999998" green="0.27450981740000002" blue="0.20392158630000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                </state>
+                                <connections>
+                                    <action selector="recalculateButtonPressed:" destination="Qnn-sl-Q90" eventType="touchUpInside" id="9fu-Oo-6HQ"/>
+                                    <action selector="recalculateButtonPressed:" destination="edO-Ut-87J" eventType="touchUpInside" id="jLE-V2-2Gz"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="zCe-2m-2PT"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="Vc9-8r-Z9u" secondAttribute="bottom" id="7SP-tJ-c45"/>
+                            <constraint firstItem="YN2-mp-SBt" firstAttribute="centerY" secondItem="QBH-QS-2DJ" secondAttribute="centerY" constant="-50" id="848-am-h3p"/>
+                            <constraint firstItem="Vc9-8r-Z9u" firstAttribute="leading" secondItem="zCe-2m-2PT" secondAttribute="leading" id="DC6-bu-OWf"/>
+                            <constraint firstItem="zCe-2m-2PT" firstAttribute="trailing" secondItem="Vc9-8r-Z9u" secondAttribute="trailing" id="LBI-z7-Wug"/>
+                            <constraint firstItem="3wU-CN-9Hi" firstAttribute="leading" secondItem="QBH-QS-2DJ" secondAttribute="leadingMargin" constant="-16" id="jaX-kh-Lxl"/>
+                            <constraint firstAttribute="bottom" secondItem="3wU-CN-9Hi" secondAttribute="bottom" constant="230" id="moL-3u-VAQ"/>
+                            <constraint firstItem="Vc9-8r-Z9u" firstAttribute="top" secondItem="QBH-QS-2DJ" secondAttribute="top" id="qt1-uK-GyK"/>
+                            <constraint firstAttribute="trailingMargin" secondItem="3wU-CN-9Hi" secondAttribute="trailing" constant="-16" id="waZ-Zr-Oya"/>
+                            <constraint firstItem="YN2-mp-SBt" firstAttribute="centerX" secondItem="QBH-QS-2DJ" secondAttribute="centerX" id="ykC-sZ-M7A"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="adviceLabel" destination="hw7-mi-Ktp" id="AWD-ao-dAa"/>
+                        <outlet property="bmiLabel" destination="oBl-oX-BhE" id="KlS-Pt-UGQ"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xjb-yW-qlP" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="Qnn-sl-Q90" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="1030" y="-2"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="crew-bmi" width="245.33332824707031" height="436"/>
+        <image name="zoro" width="393" height="852"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
